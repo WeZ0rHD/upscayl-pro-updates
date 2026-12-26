@@ -1,15 +1,15 @@
 {
-  "version": "1.2.0",
-  "notes": "Upscayl Pro 1.2.0",
-  "pub_date": "2026-12-26T16:35:00.000Z",
+  "version": "1.3.0",
+  "notes": "Upscayl Pro 1.3.0",
+  "pub_date": "2026-12-26T19:07:45.000Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZEF4cnJleW9QdjNsdFFDMmIzTGFFS0l0QTMrVWtjQ2hnblJPQXlPNjZuQlBwUXd1emhZZUozREl3WVZiRVM1ZFYyaWZ2K2xDUk8yV0lrMWplUmpWUThwSkJ2MHRZM2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzAyODQzCWZpbGU6VXBzY2F5bCBQcm8uYXBwLnRhci5negpBbkg5RFhCWnJOdlZkUXFlcVloUWZRVHZONGZWaXN4b1NkTGgxYVlxbzFMMXdFZnNNeWppZCtlTlNHQzBqWWR6T0g3QWdpNmlMbjdndFBKWmxKRmpDQT09Cg==",
-      "url": "https://raw.githubusercontent.com/WeZ0rHD/upscayl-pro-updates/main/releases/v1.2.0/Upscayl.Pro_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZEF4cnJleW9QdjhmdGdrNTBsTmxPMG1FU0RJMC9QaGlMNWJFMFFBekJUYThnVHRpVUJWWmNRaUtSc09abjRkdjhDSmYweEp0d0JMSHQxcmdlRHl0NXBqV2JDRkhpRmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzEyMDIwCWZpbGU6VXBzY2F5bCBQcm8uYXBwLnRhci5negp1Tk5rbUJlZFB6dzlpby8xckJhcmRLeVhLN1NxcTNiSEpJK1FIeUJCNU44ODZNaGJ5eDNiZ2hqWFFrMnV4alh0N1pqZkNKSVFDMVp0UVhqV2k3SThEQT09Cg==",
+      "url": "https://raw.githubusercontent.com/WeZ0rHD/upscayl-pro-updates/main/releases/v1.3.0/Upscayl.Pro_aarch64.app.tar.gz"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZEF4cnJleW9QdjNsdFFDMmIzTGFFS0l0QTMrVWtjQ2hnblJPQXlPNjZuQlBwUXd1emhZZUozREl3WVZiRVM1ZFYyaWZ2K2xDUk8yV0lrMWplUmpWUThwSkJ2MHRZM2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzAyODQzCWZpbGU6VXBzY2F5bCBQcm8uYXBwLnRhci5negpBbkg5RFhCWnJOdlZkUXFlcVloUWZRVHZONGZWaXN4b1NkTGgxYVlxbzFMMXdFZnNNeWppZCtlTlNHQzBqWWR6T0g3QWdpNmlMbjdndFBKWmxKRmpDQT09Cg==",
-      "url": "https://raw.githubusercontent.com/WeZ0rHD/upscayl-pro-updates/main/releases/v1.2.0/Upscayl.Pro_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZEF4cnJleW9QdjhmdGdrNTBsTmxPMG1FU0RJMC9QaGlMNWJFMFFBekJUYThnVHRpVUJWWmNRaUtSc09abjRkdjhDSmYweEp0d0JMSHQxcmdlRHl0NXBqV2JDRkhpRmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzEyMDIwCWZpbGU6VXBzY2F5bCBQcm8uYXBwLnRhci5negp1Tk5rbUJlZFB6dzlpby8xckJhcmRLeVhLN1NxcTNiSEpJK1FIeUJCNU44ODZNaGJ5eDNiZ2hqWFFrMnV4alh0N1pqZkNKSVFDMVp0UVhqV2k3SThEQT09Cg==",
+      "url": "https://raw.githubusercontent.com/WeZ0rHD/upscayl-pro-updates/main/releases/v1.3.0/Upscayl.Pro_aarch64.app.tar.gz"
     }
   }
 }
